@@ -1,0 +1,13 @@
+Copyright (c) 2026 AdarshXD. All rights reserved.
+
+You may install and use this skill for free, including for paid and commercial work. What you make with it is yours.
+
+Without my written permission, you may not:
+- use any part of it to make or improve another skill, prompt pack or similar product
+- share, re-upload or sell it, changed or unchanged
+- publish a modified version
+- remove this notice
+
+GitHub's own terms still let people view and fork this repository there.
+
+The skill comes as is, with no warranty. I am not liable for any damage from its use.
